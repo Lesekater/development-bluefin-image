@@ -17,7 +17,10 @@ declare -A RPM_PACKAGES=(
     fish \
     deja-dup \
     xdg-desktop-portal-hyprland \
-    wofi"
+    wofi \
+    slurp \
+    grim \
+    gnome-keyring"
 
   ["copr:lionheartp/Hyprland"]="\
     hypridle \
